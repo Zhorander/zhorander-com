@@ -1,0 +1,5 @@
+(library
+ (name            database)
+ (public_name     zhorander_com.database)
+ (libraries       core opium caqti caqti-driver-mariadb caqti-lwt yojson lwt.unix)
+ (preprocess (pps lwt_ppx ppx_deriving_yojson ppx_jane)))

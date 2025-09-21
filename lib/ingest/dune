@@ -1,0 +1,6 @@
+(library
+ (name        ingest)
+ (public_name zhorander_com.ingest)
+ (libraries   caqti caqti-lwt lwt cohttp-lwt-unix yojson core)
+ (preprocess
+  (pps lwt_ppx ppx_deriving_yojson)))

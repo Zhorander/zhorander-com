@@ -1,0 +1,4 @@
+(executables
+ (names migrate rollback)
+ (public_names migrate_database rollback_database)
+ (libraries zhorander_com caqti caqti-lwt lwt))

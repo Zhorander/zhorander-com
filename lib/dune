@@ -1,0 +1,9 @@
+(library
+ (name zhorander_com)
+ (libraries
+  zhorander_com.controllers
+  zhorander_com.models
+  zhorander_com.ingest
+  zhorander_com.database)
+ (preprocess
+  (pps lwt_ppx ppx_deriving_yojson)))

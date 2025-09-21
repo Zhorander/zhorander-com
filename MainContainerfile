@@ -1,0 +1,17 @@
+FROM docker.io/ubuntu:24.04
+
+RUN apt-get update
+RUN apt-get install -y --no-install-recommends libpq5 shadowsocks-libev mariadb-client libmariadb-dev
+
+ENV BLOG_DB "webapp"
+ENV BLOG_DB_PASSWORD ""
+ENV BLOG_DB_USER ""
+ENV BLOG_DB_PORT "3306"
+ENV BLOG_DB_HOST "127.0.0.1"
+
+WORKDIR /app
+
+COPY ./dist ./dist
+COPY ./_build/default/bin/main.exe .
+
+CMD ["./main.exe"]

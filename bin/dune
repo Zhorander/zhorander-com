@@ -1,0 +1,5 @@
+(executables
+ (names main job_webapp)
+ (public_names elias_website job_webapp)
+ (libraries zhorander_com core opium tyxml)
+ (preprocess (pps tyxml-ppx)))

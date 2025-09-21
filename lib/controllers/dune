@@ -1,0 +1,5 @@
+(library
+ (name            controllers)
+ (public_name     zhorander_com.controllers)
+ (libraries       core lwt.unix opium zhorander_com.models zhorander_com.ingest)
+ (preprocess (pps lwt_ppx)))

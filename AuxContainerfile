@@ -1,0 +1,15 @@
+FROM docker.io/fedora:42
+
+RUN dnf update -y && dnf install -y libev libpq mariadb
+
+ENV BLOG_DB "webapp"
+ENV BLOG_DB_PASSWORD ""
+ENV BLOG_DB_USER ""
+ENV BLOG_DB_PORT "3306"
+ENV BLOG_DB_HOST "127.0.0.1"
+
+WORKDIR /app
+
+COPY ./_build/default/bin/job_webapp.exe .
+
+CMD ["./job_webapp.exe"]
